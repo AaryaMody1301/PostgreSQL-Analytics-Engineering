@@ -1,7 +1,7 @@
-# SQL Practice Project
+# PostgreSQL Analytics Engineering
 
-[![SQL quality](https://github.com/AaryaMody1301/SQL_Practice_Project/actions/workflows/sql-quality.yml/badge.svg)](https://github.com/AaryaMody1301/SQL_Practice_Project/actions/workflows/sql-quality.yml)
-[![Performance evidence](https://github.com/AaryaMody1301/SQL_Practice_Project/actions/workflows/performance.yml/badge.svg)](https://github.com/AaryaMody1301/SQL_Practice_Project/actions/workflows/performance.yml)
+[![SQL quality](https://github.com/AaryaMody1301/PostgreSQL-Analytics-Engineering/actions/workflows/sql-quality.yml/badge.svg)](https://github.com/AaryaMody1301/PostgreSQL-Analytics-Engineering/actions/workflows/sql-quality.yml)
+[![Performance evidence](https://github.com/AaryaMody1301/PostgreSQL-Analytics-Engineering/actions/workflows/performance.yml/badge.svg)](https://github.com/AaryaMody1301/PostgreSQL-Analytics-Engineering/actions/workflows/performance.yml)
 
 A PostgreSQL analytics-engineering portfolio case study rebuilt from a SQL learning project. The repository keeps the original course questions as attributed foundations, then adds reproducible setup, correctness contracts, original analytical models/questions, measured performance engineering, and release-grade documentation.
 
